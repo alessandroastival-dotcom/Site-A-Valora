@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A-Valora | Site Institucional</title>
+  <style>
+:root{
+
+    /* Identidade A-Valora */
+
+    --azul:#071d35;
+    --azul-hover:#123652;
+
+    --amarelo:#c6a44a;
+    --vermelho:#9c3324;
+
+    --branco:#FFFFFF;
+    --cinza:#f6efe6;
+    --cinza2:#e6dccf;
+
+    --texto:#2f2a24;
+
+}
+.logo{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:10px 14px;
+    border-radius:16px;
+    background:#efe4d0;
+    box-shadow:0 6px 18px rgba(0,0,0,.14);
+    backdrop-filter:blur(4px);
+}
+.logo img{
+    width:260px;
+    height:auto;
+    display:block;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:linear-gradient(180deg, var(--cinza) 0%, #efe4d0 100%);
+
+    color:var(--texto);
+
+    line-height:1.7;
+
+}
+
+/* ===================================== */
+/* HEADER */
+/* ===================================== */
+
+header{
+
+    background:linear-gradient(135deg, var(--azul) 0%, #0e2d49 100%);
+
+    padding:20px 8%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+
+    box-shadow:0 4px 18px rgba(0,0,0,.12);
+
+}
+
+header h1{
+
+    color:white;
+
+    font-size:34px;
+
+}
+
+nav{
+
+    display:flex;
+
+    gap:18px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:bold;
+
+    padding:10px 18px;
+
+    border-radius:6px;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    background:var(--amarelo);
+
+    color:var(--azul);
+
+}
+
+/* ===================================== */
+/* HERO */
+/* ===================================== */
+
+#inicio{
+
+    background:linear-gradient(
+        135deg,
+        var(--azul),
+        #143a57
+    );
+
+    color:white;
+
+    padding:120px 8%;
+
+}
+
+#inicio h2{
+
+    font-size:52px;
+
+    max-width:700px;
+
+    margin-bottom:25px;
+
+    color:white;
+
+}
+
+#inicio p{
+
+    max-width:650px;
+
+    font-size:20px;
+
+    color:#f3f3f3;
+
+}
+
+.hero-actions{
+
+    display:flex;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+    margin-top:30px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:13px 20px;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn-primary{
+
+    background:linear-gradient(135deg, var(--amarelo) 0%, #dcbf6a 100%);
+
+    color:var(--azul);
+
+    box-shadow:0 8px 18px rgba(198,164,74,.25);
+
+}
+
+.btn-primary:hover{
+
+    background:white;
+
+    color:var(--azul);
+
+    transform:translateY(-2px);
+
+}
+
+.btn-secondary{
+
+    background:transparent;
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.5);
+
+}
+
+.btn-secondary:hover{
+
+    background:rgba(255,255,255,.15);
+
+}
+
+.section-intro{
+
+    margin-bottom:20px;
+
+    max-width:780px;
+
+    color:var(--texto);
+
+}
+
+/* ===================================== */
+
+section{
+
+    padding:70px 8%;
+
+}
+
+h2{
+
+    color:var(--azul);
+
+    margin-bottom:25px;
+
+    font-size:34px;
+
+}
+
+/* ===================================== */
+/* CARDS */
+/* ===================================== */
+
+article{
+
+    background:linear-gradient(145deg, #ffffff 0%, #f9f4ea 100%);
+
+    padding:30px;
+
+    margin-bottom:20px;
+
+    border-radius:14px;
+
+    border-left:8px solid var(--vermelho);
+
+    box-shadow:0 10px 28px rgba(7,29,53,.08);
+
+    transition:.35s;
+
+}
+
+article:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 16px 36px rgba(7,29,53,.14);
+
+}
+
+article h3{
+
+    color:var(--azul);
+
+    margin-bottom:12px;
+
+}
+
+/* ===================================== */
+/* LISTA */
+/* ===================================== */
+
+ul{
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:35px 45px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+}
+
+ul li{
+
+    margin-bottom:12px;
+
+}
+
+/* ===================================== */
+/* FORMULÁRIO */
+/* ===================================== */
+
+form{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:12px;
+
+    max-width:650px;
+
+    display:grid;
+
+    gap:18px;
+
+    box-shadow:0 8px 22px rgba(0,0,0,.08);
+
+    min-height:100%;
+
+}
+
+label{
+
+    display:grid;
+
+    gap:8px;
+
+    font-weight:bold;
+
+}
+
+input,
+textarea{
+
+    padding:14px;
+
+    border:1px solid #CCCCCC;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+input:focus,
+textarea:focus{
+
+    border-color:var(--amarelo);
+
+    outline:none;
+
+    box-shadow:0 0 8px rgba(212,175,55,.4);
+
+}
+
+textarea{
+
+    min-height:150px;
+
+}
+
+/* ===================================== */
+/* BOTÃO */
+/* ===================================== */
+
+button{
+
+    background:linear-gradient(135deg, var(--amarelo) 0%, #dcbf6a 100%);
+
+    color:var(--azul);
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 8px 18px rgba(198,164,74,.24);
+
+}
+
+button:hover{
+
+    background:linear-gradient(135deg, var(--vermelho) 0%, #b63a28 100%);
+
+    color:white;
+
+    transform:translateY(-2px);
+
+}
+
+/* ===================================== */
+/* FOOTER */
+/* ===================================== */
+
+footer{
+
+    background:var(--azul);
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px;
+
+    margin-top:60px;
+
+}
+
+.map-card{
+
+    margin-top:0;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 22px rgba(0,0,0,.08);
+
+    border:1px solid var(--cinza2);
+
+    background:white;
+
+    height:100%;
+
+    padding:0;
+
+}
+
+.map-card iframe{
+
+    display:block;
+
+    width:100%;
+
+    height:100%;
+
+    min-height:220px;
+
+    border:0;
+
+}
+
+.contact-layout{
+
+    display:grid;
+
+    grid-template-columns:1fr;
+
+    gap:24px;
+
+}
+
+.contact-content{
+
+    display:grid;
+
+    gap:20px;
+
+}
+
+.form-map-row{
+
+    display:grid;
+
+    grid-template-columns:minmax(0, 1fr) 580px;
+
+    gap:24px;
+
+    align-items:start;
+
+}
+
+.compact-map{
+
+    width:100%;
+
+    max-width:580px;
+
+    min-height:220px;
+
+    height:100%;
+
+    justify-self:end;
+
+    align-self:start;
+
+    padding:0;
+
+    border-radius:12px;
+
+}
+
+.map-link{
+
+    display:inline-block;
+
+    margin:16px 0 0 0;
+
+    padding:10px 16px;
+
+    background:linear-gradient(135deg, var(--azul) 0%, var(--azul-hover) 100%);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:999px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+    box-shadow:0 8px 18px rgba(7,29,53,.18);
+
+}
+
+.map-link:hover{
+
+    background:linear-gradient(135deg, var(--azul-hover) 0%, var(--azul) 100%);
+
+    transform:translateY(-2px);
+
+}
+
+.address-highlight{
+
+    display:inline-block;
+
+    margin-top:8px;
+
+    padding:8px 12px;
+
+    background:var(--cinza);
+
+    border-left:4px solid var(--amarelo);
+
+    border-radius:6px;
+
+    font-weight:bold;
+
+    color:var(--azul);
+
+}
+
+/* ===================================== */
+/* RESPONSIVO */
+/* ===================================== */
+
+@media(max-width:900px){
+
+header{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+nav{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+#inicio{
+
+padding:90px 8%;
+
+}
+
+#inicio h2{
+
+font-size:38px;
+
+}
+
+section{
+
+padding:50px 8%;
+
+}
+
+}
+</style>
+</head>
+<body>
+
+  <header>
+
+    <a href="#" class="logo">
+        <img src="Logo.png" alt="Logo A-Valora">
+    </a>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#empresa">Empresa</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#assessoria">Assessoria</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+</header>
+
+  <main>
+    <section id="inicio">
+      <h2>A-Valora</h2>
+      <p>
+        Economia circular aplicada ao setor cerâmico e siderúrgico.
+      </p>
+      <p>
+        Transformamos resíduos industriais em materiais utilizáveis para comercialização,
+        contribuindo para a sustentabilidade, a eficiência operacional e o desenvolvimento de soluções de valor.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contato">Fale conosco</a>
+        <a class="btn btn-secondary" href="#produtos">Conheça nossos produtos</a>
+      </div>
+    </section>
+
+    <section id="empresa">
+      <h2>A Empresa</h2>
+      <p class="section-intro">
+        A A-Valora atua na transformação de resíduos industriais em soluções com valor econômico e ambiental,
+        com foco em sustentabilidade, inovação e responsabilidade operacional.
+      </p>
+
+      <article>
+        <h3>Objetivo</h3>
+        <p>Transformar resíduos industriais em materiais utilizáveis para comercialização, eliminando operações convencionais de descarte.</p>
+      </article>
+
+      <article>
+        <h3>Missão</h3>
+        <p>Contribuir efetivamente para a sustentabilidade das atividades industriais por meio da transformação dos resíduos gerados, empregando tecnologias inovadoras, eficientes e economicamente viáveis.</p>
+      </article>
+
+      <article>
+        <h3>Visão</h3>
+        <p>Ser uma empresa de referência junto a clientes, empregados e sociedade, com presença transformadora nos principais centros industriais.</p>
+      </article>
+    </section>
+
+    <section id="produtos">
+      <h2>Produtos</h2>
+      <p class="section-intro">
+        Oferecemos soluções tecnológicas para o tratamento de escórias e processos siderúrgicos, com foco em desempenho e eficiência.
+      </p>
+
+      <article>
+        <h3>Fluidex-A-V</h3>
+        <p><strong>Aplicação:</strong> aditivo fluidificante para escórias de tratamento de aços e ferros fundidos líquidos.</p>
+        <ul>
+          <li>Produto fornecido sob a forma de briquetes, contendo fluorita sintética e óxidos de cálcio e magnésio.</li>
+          <li>Possibilita economia de cal de adição e/ou aumento da vida útil de panelas de aço.</li>
+          <li>Baixíssimos teores de fósforo, sílica e óxidos de ferro.</li>
+          <li>Reduz a temperatura de fusão da escória, mantendo-a fluida nas temperaturas de tratamento dos aços.</li>
+          <li>Favorece a dessulfuração e incorporação de inclusões não-metálicas.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Fluidex-AV3</h3>
+        <p><strong>Aplicação:</strong> aditivo fluidificante para escórias de tratamento de aços e ferros fundidos líquidos.</p>
+        <ul>
+          <li>Produto fornecido sob a forma de briquetes, contendo fluorita sintética e óxidos de cálcio e magnésio.</li>
+          <li>Maior poder fluidificante devido a maior proporção de fluoreto de cálcio.</li>
+          <li>Possibilita economia de cal de adição e/ou aumento da vida útil de panelas de aço.</li>
+          <li>Baixíssimos teores de fósforo, sílica e óxidos de ferro.</li>
+          <li>Reduz a temperatura de fusão da escória, mantendo-a fluida nas temperaturas de tratamento dos aços.</li>
+          <li>Favorece a dessulfuração e incorporação de inclusões não metálicas.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Fluidex-S2</h3>
+        <p><strong>Aplicação:</strong> acalmação de escórias de fornos elétricos a arco em potes de escória.</p>
+        <ul>
+          <li>Produto fornecido sob a forma de briquetes, contendo fluorita sintética, óxidos de cálcio, magnésio, silício e alumínio.</li>
+          <li>Maior poder fluidificante devido à maior proporção de fluoreto de cálcio.</li>
+          <li>Indicado para a acalmação de escórias em pote de escória ou em panela.</li>
+          <li>Promove a desestabilização das bolhas existentes na escória pela redução da tensão superficial.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="assessoria">
+      <h2>Assessoria</h2>
+      <p class="section-intro">
+        A A-Valora oferece suporte técnico e estratégico para fortalecer gestão, inovação e desempenho operacional em ambientes industriais complexos.
+      </p>
+
+      <article>
+        <h3>Gestão e Estratégia</h3>
+        <ul>
+          <li>Gerenciamento da rotina.</li>
+          <li>Metodologia e padronização de rotinas.</li>
+          <li>Relacionamento entre clientes e fornecedores internos.</li>
+          <li>Informatização e automação de rotinas.</li>
+          <li>Otimização de quadro de pessoal.</li>
+          <li>Padronização da qualidade na prestação de serviços e produtos.</li>
+          <li>Planejamento de melhorias, gestão de projetos e acompanhamento de resultados.</li>
+          <li>Inovação e definição de metas desafiadoras.</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Tecnologia Siderúrgica</h3>
+        <ul>
+          <li>Suporte especializado às áreas de produção e engenharia de processos.</li>
+          <li>Tratamento de gusa líquido.</li>
+          <li>Aciarias a oxigênio, aciarias elétricas e refino secundário dos aços.</li>
+          <li>Treinamento de pessoal operacional e de engenharia.</li>
+          <li>Suporte ao desenvolvimento de produtos siderúrgicos.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p class="section-intro">
+        Entre em contato para discutir soluções, demandas técnicas ou oportunidades de parceria.
+      </p>
+
+      <div class="contact-layout">
+        <div class="contact-content">
+          <article>
+            <h3>Endereço</h3>
+            <p class="address-highlight">Rua Nossa Senhora de Fátima, 611 - Paulicéia, Piracicaba - SP, 13424-230</p>
+            <p><strong>Telefone:</strong> (19) 3422-3134</p>
+            <p><strong>E-mail:</strong> comercial03@a-valora.com.br</p>
+            <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Rua+Nossa+Senhora+de+F%C3%A1tima%2C+611%2C+Paulic%C3%A9ia%2C+Piracicaba%2C+SP%2C+13424-230" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
+          </article>
+
+          <div class="form-map-row">
+            <form>
+              <label>
+                Nome:
+                <input type="text" name="nome">
+              </label>
+
+              <label>
+                E-mail:
+                <input type="email" name="email">
+              </label>
+
+              <label>
+                Mensagem:
+                <textarea name="mensagem"></textarea>
+              </label>
+
+              <button type="submit">Enviar</button>
+            </form>
+
+            <div class="map-card compact-map">
+              <iframe
+                title="Localização da A-Valora"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                src="https://www.google.com/maps?q=Rua%20Nossa%20Senhora%20de%20F%C3%A1tima,%20611,%20Paulic%C3%A9ia,%20Piracicaba,%20SP,%2013424-230&output=embed">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>A-Valora - Protótipo MVP</p>
+  </footer>
+
+</body>
+</html>
